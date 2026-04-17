@@ -1,3 +1,5 @@
+![memory-diff-agent — git log your agent's mind](images/memory-diff-agent.jpg)
+
 # Memory-Diff-Agent — Building An LLM Agent Whose Memory Is A Folder Of Markdown Files
 
 ## When An Agent Remembers Something About You, You Should Be Able To Read It, Edit It, And Roll It Back
